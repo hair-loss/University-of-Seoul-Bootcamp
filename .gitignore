@@ -1,0 +1,29 @@
+# 데이터와 모델
+data/
+models/
+*.pt
+*.pth
+*.safetensors
+
+# 실험 결과
+results/
+masks/
+submission*.csv
+*.zip
+
+# 로컬 검토 및 백업
+human_review/
+_notebook_backups/
+_mask_review_*/
+local_score*.csv
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# 편집기 / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
